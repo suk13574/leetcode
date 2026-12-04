@@ -551,6 +551,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0765-couples-holding-hands](https://github.com/suk13574/leetcode/tree/main/0765-couples-holding-hands/) | Hard |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suk13574/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/suk13574/leetcode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/suk13574/leetcode/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/suk13574/leetcode/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -676,6 +677,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0765-couples-holding-hands](https://github.com/suk13574/leetcode/tree/main/0765-couples-holding-hands/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/suk13574/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suk13574/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/suk13574/leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/suk13574/leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/suk13574/leetcode/tree/main/1306-jump-game-iii/) | Medium |
@@ -710,6 +712,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0765-couples-holding-hands](https://github.com/suk13574/leetcode/tree/main/0765-couples-holding-hands/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/suk13574/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suk13574/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/suk13574/leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/suk13574/leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/suk13574/leetcode/tree/main/1306-jump-game-iii/) | Medium |
@@ -798,6 +801,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suk13574/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/suk13574/leetcode/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -901,4 +905,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/suk13574/leetcode/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suk13574/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
