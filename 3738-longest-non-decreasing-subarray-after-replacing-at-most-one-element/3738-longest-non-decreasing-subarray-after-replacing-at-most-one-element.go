@@ -1,27 +1,45 @@
-    func longestSubarray(nums []int) int {
-        n := len(nums)
-        dp := make([][2]int, n+1)
+func longestSubarray(nums []int) int {
+    n := len(nums)
 
-        dp[0][0] = 1
-        dp[0][1] = 1
+    left := make([]int, n)
+    right := make([]int, n)
 
-        res := 1
+    left[0] = 1
+    right[n-1] = 1
 
-        for i := 1; i < len(nums); i++ {
-            dp[i][0] = 1
-            dp[i][1] = 2
+    for i := 1; i < n; i++ {
+        left[i] = 1
 
-            if nums[i-1] <= nums[i] {
-                dp[i][0] = dp[i-1][0]+1
-                dp[i][1] = dp[i-1][1]+1
-            }
+        if nums[i-1] <= nums[i] {
+            left[i] = left[i-1] + 1
+        }
+    }
 
-            if i >= 2 && nums[i-2] <= nums[i] {
-                dp[i][1] = max(dp[i][1], dp[i-2][0]+2)
-            }
+    for i := n-2; i >= 0; i-- {
+        right[i] = 1
 
-            res = max(res, dp[i][0], dp[i][1], dp[i-1][0]+1)
+        if nums[i] <= nums[i+1] {
+            right[i] = right[i+1] + 1
+        }
+    }
+
+    res := 1
+
+    for i := 0; i < n; i++ {
+        res = max(res, left[i])
+
+        if i > 0 {
+            res = max(res, left[i-1]+1)
         }
 
-        return res
+        if i < n-1 {
+            res = max(res, right[i+1]+1)
+        }
+
+        if i > 0 && i < n-1 && nums[i-1] <= nums[i+1] {
+            res = max(res, left[i-1]+1+right[i+1])
+        }
     }
+
+    return res
+}
